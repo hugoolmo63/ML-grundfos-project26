@@ -13,3 +13,12 @@ venv/
 env/
 .venv/.DS_Store
 data/.DS_Store
+
+# Data files and instruction
+ProjectDescription2026_MachineLearning.pdf
+data/case1
+data/case1/test1.csv
+data/case1/test2.csv
+data/case2
+data/case2/test1.csv
+data/case2/test2.csv
