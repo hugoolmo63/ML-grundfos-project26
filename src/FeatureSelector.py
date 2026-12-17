@@ -178,7 +178,7 @@ class FeatureSelector:
         pipeline = make_pipeline(StandardScaler(), Lasso(fit_intercept=fit_intercept,
                                  max_iter=max_iter, random_state=self.random_state))
         # Broad fixed grid avoids learning a scaling transform outside CV.
-        search = GridSearchCV(pipeline, {"lasso__alpha": np.logspace(-6, 3, 80)},
+        search = GridSearchCV(pipeline, {"lasso__alpha": np.logspace(-3, 3, 80)},
                               cv=self.splits_, scoring="neg_root_mean_squared_error")
         search.fit(self.X, self.y)
         model = search.best_estimator_
